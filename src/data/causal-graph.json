@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "destination",
+      "label": "Destination",
+      "role": "confounder",
+      "description": "Perbedaan karakteristik antar tempat F&B."
+    },
+    {
+      "id": "time",
+      "label": "Review Age",
+      "role": "confounder",
+      "description": "Usia review relatif dari waktu scraping."
+    },
+    {
+      "id": "taste",
+      "label": "Taste",
+      "role": "covariate",
+      "description": "Sentimen aspek rasa dari teks review."
+    },
+    {
+      "id": "price",
+      "label": "Price",
+      "role": "covariate",
+      "description": "Sentimen aspek harga/value."
+    },
+    {
+      "id": "ambience",
+      "label": "Ambience",
+      "role": "covariate",
+      "description": "Sentimen suasana dan kenyamanan."
+    },
+    {
+      "id": "facility",
+      "label": "Facility",
+      "role": "covariate",
+      "description": "Sentimen fasilitas seperti parkir/toilet/Wi-Fi."
+    },
+    {
+      "id": "service",
+      "label": "Service",
+      "role": "treatment",
+      "description": "Treatment utama: sentimen pelayanan positif vs negatif.",
+      "effect": {
+        "aspect": "service",
+        "treatment_definition": "service_score > 0",
+        "control_definition": "service_score < 0",
+        "outcome": "stars (1-5)",
+        "sample_size": 2433,
+        "treated": 1496,
+        "control": 937,
+        "mean_positive": 4.5528,
+        "mean_negative": 3.5977,
+        "naive_difference": 0.9552,
+        "ate": 0.6661,
+        "ci_low": 0.5547,
+        "ci_high": 0.7775,
+        "propensity_auc": 0.8216,
+        "propensity_clipped_share": 0.0456,
+        "reliability": "good",
+        "reliability_note": "Overlap treatment/control memadai untuk eksplorasi utama."
+      }
+    },
+    {
+      "id": "rating",
+      "label": "Rating",
+      "role": "outcome",
+      "description": "Outcome kepuasan: stars 1-5."
+    }
+  ],
+  "edges": [
+    {
+      "source": "destination",
+      "target": "service",
+      "label": "context"
+    },
+    {
+      "source": "destination",
+      "target": "rating",
+      "label": "context"
+    },
+    {
+      "source": "time",
+      "target": "service",
+      "label": "temporal"
+    },
+    {
+      "source": "time",
+      "target": "rating",
+      "label": "temporal"
+    },
+    {
+      "source": "taste",
+      "target": "rating",
+      "label": "experience"
+    },
+    {
+      "source": "price",
+      "target": "rating",
+      "label": "experience"
+    },
+    {
+      "source": "ambience",
+      "target": "rating",
+      "label": "experience"
+    },
+    {
+      "source": "facility",
+      "target": "rating",
+      "label": "experience"
+    },
+    {
+      "source": "service",
+      "target": "rating",
+      "label": "estimated causal effect"
+    }
+  ],
+  "identification_note": "Model utama mengestimasi efek service sentiment terhadap rating dengan adjustment atas destination, review age, dan dimensi pengalaman teramati. Interpretasi kausal bergantung pada asumsi no unmeasured confounding, consistency, positivity, dan correct measurement."
+}

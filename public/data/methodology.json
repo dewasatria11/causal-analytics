@@ -1,0 +1,46 @@
+{
+  "project_title": "Visual Analytics for Causal Modeling of Customer Satisfaction in Yogyakarta F&B Reviews",
+  "primary_treatment": "service sentiment: positive vs negative",
+  "outcome": "Google review star rating (1-5)",
+  "estimator": "AIPW (Augmented Inverse Probability Weighting / doubly robust)",
+  "covariates": [
+    "destination",
+    "relative review age",
+    "taste",
+    "price",
+    "ambience",
+    "facility"
+  ],
+  "primary_effect": {
+    "aspect": "service",
+    "treatment_definition": "service_score > 0",
+    "control_definition": "service_score < 0",
+    "outcome": "stars (1-5)",
+    "sample_size": 2433,
+    "treated": 1496,
+    "control": 937,
+    "mean_positive": 4.5528,
+    "mean_negative": 3.5977,
+    "naive_difference": 0.9552,
+    "ate": 0.6661,
+    "ci_low": 0.5547,
+    "ci_high": 0.7775,
+    "propensity_auc": 0.8216,
+    "propensity_clipped_share": 0.0456,
+    "reliability": "good",
+    "reliability_note": "Overlap treatment/control memadai untuk eksplorasi utama."
+  },
+  "assumptions": [
+    "No unmeasured confounding setelah adjustment pada kovariat yang tersedia.",
+    "Positivity: peluang menerima treatment/control tidak nol pada strata kovariat yang relevan.",
+    "Consistency/SUTVA untuk definisi treatment berbasis sentimen pelayanan.",
+    "Aspect sentiment yang diekstrak dari teks merupakan proxy yang cukup untuk pengalaman pelanggan."
+  ],
+  "limitations": [
+    "Dataset observasional; bukan randomized experiment.",
+    "Kolom waktu relatif dan tidak memiliki tanggal referensi scraping pada file raw.",
+    "Treatment dan beberapa kovariat diekstrak dari review yang sama dengan outcome rating, sehingga measurement bias tetap mungkin.",
+    "Aspect extraction baseline menggunakan lexicon/rule-based agar reproducible; dapat ditingkatkan dengan IndoBERT.",
+    "Efek dengan overlap lemah hanya ditampilkan sebagai eksplorasi, bukan klaim utama."
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "dataset": "Yogyakarta F&B Reviews Dataset",
+  "source": "Kaggle - dewasatria11/yogyakarta-f-and-b-reviews-dataset",
+  "total_reviews": 13489,
+  "rated_reviews": 13332,
+  "missing_ratings": 157,
+  "missing_time": 117,
+  "destinations": 150,
+  "reviewers": 12241,
+  "average_rating": 4.395,
+  "median_rating": 5.0,
+  "rating_distribution": [
+    {
+      "stars": 1,
+      "count": 922
+    },
+    {
+      "stars": 2,
+      "count": 343
+    },
+    {
+      "stars": 3,
+      "count": 712
+    },
+    {
+      "stars": 4,
+      "count": 1930
+    },
+    {
+      "stars": 5,
+      "count": 9425
+    }
+  ],
+  "sentiment_distribution": {
+    "positive": 11355,
+    "neutral": 712,
+    "negative": 1265,
+    "unknown": 157
+  },
+  "aspect_stats": [
+    {
+      "aspect": "service",
+      "mentioned": 3151,
+      "mention_rate": 0.2336,
+      "positive": 1515,
+      "neutral": 696,
+      "negative": 940,
+      "positive_share": 0.4808
+    },
+    {
+      "aspect": "taste",
+      "mentioned": 8234,
+      "mention_rate": 0.6104,
+      "positive": 5306,
+      "neutral": 2790,
+      "negative": 138,
+      "positive_share": 0.6444
+    },
+    {
+      "aspect": "price",
+      "mentioned": 1478,
+      "mention_rate": 0.1096,
+      "positive": 877,
+      "neutral": 290,
+      "negative": 311,
+      "positive_share": 0.5934
+    },
+    {
+      "aspect": "ambience",
+      "mentioned": 5999,
+      "mention_rate": 0.4447,
+      "positive": 3085,
+      "neutral": 2671,
+      "negative": 243,
+      "positive_share": 0.5143
+    },
+    {
+      "aspect": "facility",
+      "mentioned": 1851,
+      "mention_rate": 0.1372,
+      "positive": 882,
+      "neutral": 764,
+      "negative": 205,
+      "positive_share": 0.4765
+    }
+  ],
+  "top_destinations": [
+    {
+      "destination": "Ayom Jogja",
+      "review_count": 161,
+      "avg_rating": 4.96
+    },
+    {
+      "destination": "Segara by Inessya",
+      "review_count": 160,
+      "avg_rating": 4.89
+    },
+    {
+      "destination": "Kopi Padasan",
+      "review_count": 156,
+      "avg_rating": 4.85
+    },
+    {
+      "destination": "Kopi Legi",
+      "review_count": 153,
+      "avg_rating": 4.83
+    },
+    {
+      "destination": "Klinik Kopi",
+      "review_count": 153,
+      "avg_rating": 4.8
+    },
+    {
+      "destination": "Roaster And Bear",
+      "review_count": 147,
+      "avg_rating": 4.91
+    },
+    {
+      "destination": "Blanco Coffee and Books",
+      "review_count": 147,
+      "avg_rating": 4.36
+    },
+    {
+      "destination": "Lupis Mbah Satinem",
+      "review_count": 147,
+      "avg_rating": 4.2
+    },
+    {
+      "destination": "Kopi Ingkar Janji",
+      "review_count": 145,
+      "avg_rating": 4.88
+    },
+    {
+      "destination": "Gudeg Bromo Bu Tekluk",
+      "review_count": 144,
+      "avg_rating": 4.18
+    },
+    {
+      "destination": "ViaVia Jogja",
+      "review_count": 143,
+      "avg_rating": 4.48
+    },
+    {
+      "destination": "Gudeg Mercon Bu Tinah",
+      "review_count": 141,
+      "avg_rating": 2.92
+    },
+    {
+      "destination": "Rujak Es Krim Pak Nardi",
+      "review_count": 140,
+      "avg_rating": 4.66
+    },
+    {
+      "destination": "Suwatu by Mil and Bay",
+      "review_count": 140,
+      "avg_rating": 4.48
+    },
+    {
+      "destination": "Kala Jumpa",
+      "review_count": 140,
+      "avg_rating": 4.29
+    },
+    {
+      "destination": "Bakmi Kadin",
+      "review_count": 140,
+      "avg_rating": 3.64
+    },
+    {
+      "destination": "Sua Coffee",
+      "review_count": 139,
+      "avg_rating": 4.71
+    },
+    {
+      "destination": "Bale Raos Kraton",
+      "review_count": 139,
+      "avg_rating": 4.59
+    },
+    {
+      "destination": "Nalar Live",
+      "review_count": 139,
+      "avg_rating": 4.07
+    },
+    {
+      "destination": "De Slili Beach Cafe",
+      "review_count": 139,
+      "avg_rating": 3.52
+    }
+  ],
+  "time_note": "Kolom waktu bersifat relatif (mis. '2 bulan lalu'). days_ago/months_ago adalah aproksimasi, bukan tanggal kalender absolut karena tanggal referensi scraping tidak tersedia di file raw."
+}

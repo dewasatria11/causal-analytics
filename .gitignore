@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.log
+.env*
+.DS_Store
+
+# Raw / intermediate datasets stay local. Public derived JSON is committed.
+dataset/*.csv
+!dataset/.gitkeep
