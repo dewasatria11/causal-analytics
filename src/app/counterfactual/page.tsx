@@ -7,9 +7,8 @@ export default function CounterfactualPage() {
     <>
       <div className="page-head">
         <div>
-          <p className="eyebrow">Counterfactual Explorer</p>
-          <h1 className="page-title">What if the experience changed?</h1>
-          <p className="page-subtitle">Simulasikan perubahan treatment dari sentimen negatif ke positif atau sebaliknya. Untuk menjaga interpretasi, aspek dengan overlap lemah tidak dimasukkan ke simulator utama.</p>
+          <h1 className="page-title">Rating-Shift Illustration</h1>
+          <p className="page-subtitle">Lihat ilustrasi pergeseran rating saat sentimen suatu aspek berubah dari negatif ke positif atau sebaliknya. Aspek dengan overlap lemah tidak disertakan.</p>
         </div>
       </div>
       <CounterfactualSimulator effects={effects as CausalEffect[]} />

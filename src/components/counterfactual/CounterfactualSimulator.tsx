@@ -105,7 +105,7 @@ export default function CounterfactualSimulator({ effects }: { effects: CausalEf
           </p>
 
           <div style={{ marginTop: 22 }}>
-            <div className="metric-label">Counterfactual</div>
+            <div className="metric-label">Rating-Shift Illustration</div>
             <div className="big">{counterfactual.toFixed(2)} ★</div>
           </div>
 
@@ -114,8 +114,9 @@ export default function CounterfactualSimulator({ effects }: { effects: CausalEf
           </div>
 
           <p className="small-note" style={{ maxWidth: 400, margin: "14px auto 0" }}>
-            Counterfactual value is an educational approximation using the estimated
-            population-level ATE and is not an individualized causal prediction.
+            This illustration applies the estimated average treatment effect (ATE)
+            to the observed rating. The ATE describes a population average and
+            does not predict an individual review’s rating.
           </p>
         </div>
       </section>

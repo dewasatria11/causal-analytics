@@ -7,7 +7,7 @@ const links = [
   { href: "/", label: "Dimension View" },
   { href: "/reviews", label: "Table View" },
   { href: "/causal", label: "Causal Graph" },
-  { href: "/counterfactual", label: "Counterfactual" },
+  { href: "/counterfactual", label: "Rating-Shift Illustration" },
   { href: "/methodology", label: "Methodology" },
 ];
 
