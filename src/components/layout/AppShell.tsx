@@ -12,7 +12,6 @@ export default function AppShell({ children }: { children: ReactNode }) {
         </div>
         <NavLinks />
         <div className="sidebar-footer">
-          Tugas Besar<br />
           Visual Analytics for Causal Modeling Analysis
         </div>
       </aside>
